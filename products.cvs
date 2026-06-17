@@ -1,0 +1,11 @@
+article,photo,name,category,description,manufacturer,supplier,price,unit,stock_quantity,discount
+P001,images/phone_01.png,Смартфон X-Pro 128GB,Электроника,"Флагманский смартфон с камерой 50 Мп, 8 ГБ ОЗУ",TechNova,GlobalDistrib,29999.99,шт,15,10
+P002,images/laptop_02.jpeg,Ноутбук WorkBook Pro 15",Электроника,"Ноутбук для работы: i5, 16 ГБ ОЗУ, SSD 512 ГБ",NoteCraft,TechSuppliers,54990.50,шт,3,20
+P003,images/head_phones_03.jpeg,Беспроводные наушники SoundBeat,Электроника,"Наушники с шумоподавлением, до 30 ч работы",AudioMax,SoundLink,8990.00,шт,0,15
+P004,images/keyboard_04.jpeg,Механическая клавиатура RGB,Электроника,"Клавиатура с тактильными переключателями, RGB-подсветка",KeyMaster,PeripheryHub,6490.75,шт,22,5
+P005,images/mouse_05.jpeg,Игровая мышь ViperX,Электроника,"Оптическая мышь 16000 DPI, 6 программируемых кнопок",GameGear,CyberDist,3290.00,шт,8,25
+P006,images/monitor_06.jpeg,Монитор UltraView 27",Электроника,"2K, IPS, 144 Гц, HDMI/DP",ScreenTech,DisplayLink,24999.00,шт,7,0
+P007,images/tablet_07.jpeg,Планшет TabMax 10.1",Электроника,"Планшет для учёбы и работы, 64 ГБ, LTE",PadWorld,MobileSuppliers,18999.99,шт,4,12
+P008,images/smartwatch_08.jpeg,Умные часы FitTime Pro,Электроника,"Фитнес-трекер, GPS, водонепроницаемость",WearFit,SmartWear,12490.50,шт,0,30
+P009,images/router_09.jpeg,Wi-Fi роутер SpeedLink AX3000,Электроника,"Двухдиапазонный роутер, поддержка Wi-Fi 6",NetWave,RouterDist,7990.00,шт,19,8
+P010,images/powerbank_10.jpeg,Внешний аккумулятор PowerGo 20000 мАч,Электроника,"Быстрая зарядка, 2 USB-порта",PowerUp,BatteryLink,2990.99,шт,35,0

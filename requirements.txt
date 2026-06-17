@@ -1,0 +1,21 @@
+
+PyQt6>=6.4.0
+PyQt6-Qt6>=6.4.0
+PyQt6-sip>=13.4.0
+
+
+psycopg2-binary>=2.9.0
+
+Pillow>=9.0.0
+
+# Для работы с CSV (встроена в Python, не требует установки)
+# csv - уже есть в Python
+
+# Для работы с БД (встроена в Python)
+# sqlite3 - уже есть в Python
+
+# Активируйте виртуальное окружение
+# source venv/bin/activate
+
+# Установите все библиотеки из requirements.txt
+# pip install -r requirements.txt

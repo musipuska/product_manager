@@ -1,0 +1,47 @@
+# Виртуальное окружение
+venv/
+env/
+.venv/
+ENV/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.pyc
+*.pyo
+*.pyd
+
+# Базы данных
+*.db
+*.sqlite
+*.sqlite3
+*.log
+
+# Файлы IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Изображения (оставляем только .gitkeep)
+images/*.jpg
+images/*.jpeg
+images/*.png
+images/*.gif
+!images/.gitkeep
+
+# Временные файлы
+*.tmp
+*.temp
+*.bak
+*.backup
+
+# Секреты
+.env
+.secrets
+config.ini
